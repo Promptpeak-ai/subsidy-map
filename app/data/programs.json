@@ -1,0 +1,762 @@
+[
+  {
+    "title": "KfW-Gründerkredit - StartGeld",
+    "whoGetsSupport": "Existenzgründer, Unternehmensnachfolger, junge Unternehmen",
+    "whatGetsSupport": "Investitionen, Betriebsmittel, Beratungskosten bis zu 125.000 Euro",
+    "bundesland": "Bund",
+    "link": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Nachfolgen/",
+    "branche": ["alle"],
+    "vorhaben": ["gruendung", "nachfolge"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine"]
+  },
+  {
+    "title": "KfW-Unternehmerkredit",
+    "whoGetsSupport": "In- und ausländische Unternehmen jeder Größe und Rechtsform",
+    "whatGetsSupport": "Investitionen und Betriebsmittel, Unternehmensübernahmen",
+    "bundesland": "Bund",
+    "link": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Wachstum-finanzieren/",
+    "branche": ["alle"],
+    "vorhaben": ["investition", "wachstum", "betriebsmittel"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "EXIST-Gründerstipendium",
+    "whoGetsSupport": "Studierende, Absolventen, Wissenschaftler an Hochschulen und Forschungseinrichtungen",
+    "whatGetsSupport": "Lebenshaltungskosten, Sachausgaben für innovative, wissens- oder technologiebasierte Gründungsvorhaben",
+    "bundesland": "Bund",
+    "link": "https://www.exist.de/",
+    "branche": ["technologie", "it", "biotech", "medtech"],
+    "vorhaben": ["gruendung", "innovation", "forschung"],
+    "unternehmenGroesse": ["kleinstunternehmen"]
+  },
+  {
+    "title": "EXIST-Forschungstransfer",
+    "whoGetsSupport": "Teams an Hochschulen und außeruniversitären Forschungseinrichtungen",
+    "whatGetsSupport": "Forschungsarbeiten und Gründungsvorbereitung für technologieorientierte Unternehmensgründungen",
+    "bundesland": "Bund",
+    "link": "https://www.exist.de/",
+    "branche": ["technologie", "biotech", "medtech", "cleantech"],
+    "vorhaben": ["forschung", "innovation", "gruendung"],
+    "unternehmenGroesse": ["kleinstunternehmen"]
+  },
+  {
+    "title": "ZIM - Zentrales Innovationsprogramm Mittelstand",
+    "whoGetsSupport": "Mittelständische Unternehmen, Forschungseinrichtungen",
+    "whatGetsSupport": "Forschungs- und Entwicklungsprojekte, Kooperationsprojekte, Innovationsnetzwerke",
+    "bundesland": "Bund",
+    "link": "https://www.zim.de/ZIM/Navigation/DE/Home/home.html",
+    "branche": ["alle"],
+    "vorhaben": ["forschung", "innovation", "entwicklung"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "BAFA - Förderung unternehmerischen Know-hows",
+    "whoGetsSupport": "KMU der gewerblichen Wirtschaft und Angehörige der freien Berufe",
+    "whatGetsSupport": "Beratungskosten durch externe Beratungsunternehmen",
+    "bundesland": "Bund",
+    "link": "https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Unternehmensberatung/unternehmensberatung_node.html",
+    "branche": ["alle"],
+    "vorhaben": ["beratung", "digitalisierung", "nachhaltigkeit"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "BAFA - Digital Jetzt",
+    "whoGetsSupport": "KMU und Handwerksbetriebe",
+    "whatGetsSupport": "Investitionen in digitale Technologien und Qualifizierung der Beschäftigten",
+    "bundesland": "Bund",
+    "link": "https://www.bafa.de/DE/Wirtschaft/Digitalisierung/Digital_Jetzt/digital_jetzt_node.html",
+    "branche": ["alle", "handwerk"],
+    "vorhaben": ["digitalisierung", "qualifizierung"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "BAFA - Energieeffizienz und Prozesswärme",
+    "whoGetsSupport": "Unternehmen und Contractoren",
+    "whatGetsSupport": "Investitionen zur Steigerung der Energieeffizienz in Industrie und Gewerbe",
+    "bundesland": "Bund",
+    "link": "https://www.bafa.de/DE/Energie/Energieeffizienz/Energieeffizienz_und_Prozesswaerme/energieeffizienz_und_prozesswaerme_node.html",
+    "branche": ["industrie", "gewerbe", "energie"],
+    "vorhaben": ["energieeffizienz", "nachhaltigkeit"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Bayern Kapital - Venture Capital",
+    "whoGetsSupport": "Technologieorientierte Unternehmen in Bayern",
+    "whatGetsSupport": "Eigenkapitalfinanzierung für Seed, Start-up und Wachstumsphasen",
+    "bundesland": "Bayern",
+    "link": "https://www.bayernkapital.de/",
+    "branche": ["technologie", "it", "biotech", "medtech"],
+    "vorhaben": ["gruendung", "wachstum", "innovation"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine", "mittlere"]
+  },
+  {
+    "title": "LfA Förderbank Bayern - Gründungskredit",
+    "whoGetsSupport": "Existenzgründer und junge Unternehmen in Bayern",
+    "whatGetsSupport": "Kredite für Investitionen und Betriebsmittel",
+    "bundesland": "Bayern",
+    "link": "https://www.lfa.de/website/de/foerderungen/gruendung/index.php",
+    "branche": ["alle"],
+    "vorhaben": ["gruendung", "investition"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine"]
+  },
+  {
+    "title": "NRW.BANK - NRW/EU.Mikrodarlehen",
+    "whoGetsSupport": "Kleinst- und kleine Unternehmen in NRW",
+    "whatGetsSupport": "Mikrodarlehen bis 25.000 Euro für Gründung und Festigung",
+    "bundesland": "Nordrhein-Westfalen",
+    "link": "https://www.nrwbank.de/de/unternehmen/gruendung-und-festigung/nrw-mikrodarlehen/index.html",
+    "branche": ["alle"],
+    "vorhaben": ["gruendung", "festigung", "mikro"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine"]
+  },
+  {
+    "title": "NRW.BANK - Gründungs- und Wachstumsfinanzierung",
+    "whoGetsSupport": "Gründer und bestehende Unternehmen in NRW",
+    "whatGetsSupport": "Kredite und Bürgschaften für Investitionen und Betriebsmittel",
+    "bundesland": "Nordrhein-Westfalen",
+    "link": "https://www.nrwbank.de/de/unternehmen/gruendung-und-festigung/index.html",
+    "branche": ["alle"],
+    "vorhaben": ["gruendung", "wachstum", "investition"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Investitionsbank Berlin - IBB Venture Capital",
+    "whoGetsSupport": "Innovative Technologieunternehmen in Berlin",
+    "whatGetsSupport": "Beteiligungsfinanzierung für Wachstumsphasen",
+    "bundesland": "Berlin",
+    "link": "https://www.ibb.de/de/venture-capital/venture-capital.html",
+    "branche": ["technologie", "it", "fintech"],
+    "vorhaben": ["wachstum", "innovation"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "Hamburg Invest - Gründungsförderung",
+    "whoGetsSupport": "Gründer und junge Unternehmen in Hamburg",
+    "whatGetsSupport": "Beratung, Coaching und Finanzierungshilfen",
+    "bundesland": "Hamburg",
+    "link": "https://www.hamburg-invest.com/gruenden/",
+    "branche": ["alle"],
+    "vorhaben": ["gruendung", "beratung"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine"]
+  },
+  {
+    "title": "Investitionsbank Sachsen-Anhalt - Gründerkredit",
+    "whoGetsSupport": "Existenzgründer in Sachsen-Anhalt",
+    "whatGetsSupport": "Zinsgünstige Kredite für Investitionen und Betriebsmittel",
+    "bundesland": "Sachsen-Anhalt",
+    "link": "https://www.ib-sachsen-anhalt.de/unternehmen/existenzgruendung-und-unternehmensfoerderung/gruenderkredit-sachsen-anhalt/",
+    "branche": ["alle"],
+    "vorhaben": ["gruendung", "investition"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine"]
+  },
+  {
+    "title": "L-Bank Baden-Württemberg - Startfinanzierung",
+    "whoGetsSupport": "Existenzgründer und junge Unternehmen in Baden-Württemberg",
+    "whatGetsSupport": "Zinsgünstige Darlehen für Gründung und erste Geschäftsjahre",
+    "bundesland": "Baden-Württemberg",
+    "link": "https://www.l-bank.de/produkte/finanzhilfen/unternehmen/gruendung-und-festigung/startfinanzierung.html",
+    "branche": ["alle"],
+    "vorhaben": ["gruendung", "festigung"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine"]
+  },
+  {
+    "title": "Investitionsbank Schleswig-Holstein - Digitalisierungsbonus",
+    "whoGetsSupport": "KMU in Schleswig-Holstein",
+    "whatGetsSupport": "Zuschüsse für Digitalisierungsmaßnahmen",
+    "bundesland": "Schleswig-Holstein",
+    "link": "https://www.ib-sh.de/produkt/digitalisierungsbonus/",
+    "branche": ["alle"],
+    "vorhaben": ["digitalisierung"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "Bürgschaftsbank Hessen - Ausfallbürgschaften",
+    "whoGetsSupport": "KMU in Hessen",
+    "whatGetsSupport": "Bürgschaften für Kredite bis zu 2,5 Mio. Euro",
+    "bundesland": "Hessen",
+    "link": "https://www.bb-hessen.de/buergschaften/",
+    "branche": ["alle"],
+    "vorhaben": ["investition", "betriebsmittel"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "Sächsische Aufbaubank - SAB-Gründerkredit",
+    "whoGetsSupport": "Existenzgründer und Unternehmensnachfolger in Sachsen",
+    "whatGetsSupport": "Zinsgünstige Kredite für Investitionen und Betriebsmittel",
+    "bundesland": "Sachsen",
+    "link": "https://www.sab.sachsen.de/foerderprogramme/sie-suchen-foerderung-fuer-ihr-unternehmen/in-der-gruendungsphase/foerderkredit-gruendung.jsp",
+    "branche": ["alle"],
+    "vorhaben": ["gruendung", "nachfolge"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine"]
+  },
+  {
+    "title": "Thüringer Aufbaubank - Gründung Innovativ",
+    "whoGetsSupport": "Innovative Gründer in Thüringen",
+    "whatGetsSupport": "Zuschüsse und Darlehen für innovative Gründungsvorhaben",
+    "bundesland": "Thüringen",
+    "link": "https://www.aufbaubank.de/Foerderprogramme/Unternehmen/Gruendung-Innovativ",
+    "branche": ["technologie", "innovation"],
+    "vorhaben": ["gruendung", "innovation"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine"]
+  },
+  {
+    "title": "Mecklenburg-Vorpommern - Gründungskredit Plus",
+    "whoGetsSupport": "Existenzgründer und junge Unternehmen in MV",
+    "whatGetsSupport": "Zinsgünstige Kredite mit Tilgungsaussetzung",
+    "bundesland": "Mecklenburg-Vorpommern",
+    "link": "https://www.lfi-mv.de/foerderungen/unternehmen/gruendungskredit-plus/",
+    "branche": ["alle"],
+    "vorhaben": ["gruendung"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine"]
+  },
+  {
+    "title": "Niedersachsen - NBank Gründungsförderung",
+    "whoGetsSupport": "Existenzgründer in Niedersachsen",
+    "whatGetsSupport": "Kredite, Bürgschaften und Beratungsförderung",
+    "bundesland": "Niedersachsen",
+    "link": "https://www.nbank.de/Unternehmen/Gr%C3%BCndung/index.jsp",
+    "branche": ["alle"],
+    "vorhaben": ["gruendung", "beratung"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine"]
+  },
+  {
+    "title": "Rheinland-Pfalz - ISB Gründungskredit",
+    "whoGetsSupport": "Existenzgründer und Unternehmensnachfolger in RLP",
+    "whatGetsSupport": "Zinsgünstige Kredite bis 500.000 Euro",
+    "bundesland": "Rheinland-Pfalz",
+    "link": "https://isb.rlp.de/wirtschaft/gruendung-und-nachfolge/gruendungskredit-rlp",
+    "branche": ["alle"],
+    "vorhaben": ["gruendung", "nachfolge"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine"]
+  },
+  {
+    "title": "Saarland - SIKB Gründungsförderung",
+    "whoGetsSupport": "Existenzgründer im Saarland",
+    "whatGetsSupport": "Zinsgünstige Kredite und Bürgschaften",
+    "bundesland": "Saarland",
+    "link": "https://www.sikb.de/foerderprogramme/wirtschaft/gruendung/",
+    "branche": ["alle"],
+    "vorhaben": ["gruendung"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine"]
+  },
+  {
+    "title": "Brandenburg - ILB Gründungskredit",
+    "whoGetsSupport": "Existenzgründer und junge Unternehmen in Brandenburg",
+    "whatGetsSupport": "Zinsgünstige Kredite für Investitionen und Betriebsmittel",
+    "bundesland": "Brandenburg",
+    "link": "https://www.ilb.de/de/wirtschaft/gruendung-und-nachfolge/brandenburg-kredit-gruendung/",
+    "branche": ["alle"],
+    "vorhaben": ["gruendung"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine"]
+  },
+  {
+    "title": "GTAI - Ansiedlungsförderung Deutschland",
+    "whoGetsSupport": "Ausländische Investoren und Unternehmen",
+    "whatGetsSupport": "Beratung und Unterstützung bei Ansiedlungsprojekten",
+    "bundesland": "Bund",
+    "link": "https://www.gtai.de/de/invest",
+    "branche": ["alle"],
+    "vorhaben": ["ansiedlung", "investition"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "KfW - ERP-Gründerkredit - Universell",
+    "whoGetsSupport": "Existenzgründer und Unternehmensnachfolger",
+    "whatGetsSupport": "Kredite bis 25 Mio. Euro für Investitionen und Betriebsmittel",
+    "bundesland": "Bund",
+    "link": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Nachfolgen/Finanzierungsangebote/ERP-Gr%C3%BCnderkredit-Universell-(073-075)/",
+    "branche": ["alle"],
+    "vorhaben": ["gruendung", "nachfolge"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "KfW - Digitalisierungs- und Innovationskredit KMU",
+    "whoGetsSupport": "Kleine und mittlere Unternehmen",
+    "whatGetsSupport": "Investitionen in Digitalisierung und Innovation",
+    "bundesland": "Bund",
+    "link": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Innovation/Finanzierungsangebote/Digitalisierungs-und-Innovationskredit-KMU-(068)/",
+    "branche": ["alle"],
+    "vorhaben": ["digitalisierung", "innovation"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "KfW - Energieeffizienzkredit",
+    "whoGetsSupport": "Unternehmen jeder Größe und Gemeinden",
+    "whatGetsSupport": "Investitionen zur Steigerung der Energieeffizienz",
+    "bundesland": "Bund",
+    "link": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Energie-Umwelt/Finanzierungsangebote/Energieeffizienzkredit-KMU-(263)/",
+    "branche": ["alle", "energie"],
+    "vorhaben": ["energieeffizienz", "nachhaltigkeit"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "KfW - ERP-Digitalisierungs- und Innovationskredit",
+    "whoGetsSupport": "KMU aller Branchen",
+    "whatGetsSupport": "Investitionen in digitale Technologien und Innovationsprojekte",
+    "bundesland": "Bund",
+    "link": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Innovation/Finanzierungsangebote/ERP-Digitalisierungs-und-Innovationskredit-(380)/",
+    "branche": ["alle"],
+    "vorhaben": ["digitalisierung", "innovation"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "High-Tech Gründerfonds",
+    "whoGetsSupport": "Technologieorientierte Gründungsunternehmen",
+    "whatGetsSupport": "Seed-Finanzierung für innovative Technologie-Startups",
+    "bundesland": "Bund",
+    "link": "https://www.htgf.de/",
+    "branche": ["technologie", "it", "biotech", "cleantech"],
+    "vorhaben": ["gruendung", "innovation"],
+    "unternehmenGroesse": ["kleinstunternehmen"]
+  },
+  {
+    "title": "INVEST - Zuschuss für Wagniskapital",
+    "whoGetsSupport": "Private Investoren (Business Angels)",
+    "whatGetsSupport": "Zuschuss von 25% der Investitionssumme an junge innovative Unternehmen",
+    "bundesland": "Bund",
+    "link": "https://www.bmwk.de/Redaktion/DE/Artikel/Mittelstand/invest-zuschuss-fuer-wagniskapital.html",
+    "branche": ["alle"],
+    "vorhaben": ["wagniskapital", "innovation"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine"]
+  },
+  {
+    "title": "go-digital - Digitalisierung des Mittelstands",
+    "whoGetsSupport": "KMU und Handwerksbetriebe",
+    "whatGetsSupport": "Beratung und Umsetzung von Digitalisierungsmaßnahmen",
+    "bundesland": "Bund",
+    "link": "https://www.innovation-beratung-foerderung.de/INNO/Navigation/DE/go-digital/go-digital.html",
+    "branche": ["alle", "handwerk"],
+    "vorhaben": ["digitalisierung", "beratung"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "go-inno - Innovationsgutscheine",
+    "whoGetsSupport": "KMU mit Sitz in Deutschland",
+    "whatGetsSupport": "Externe Beratung für technische Innovationen und Schutzrechte",
+    "bundesland": "Bund",
+    "link": "https://www.innovation-beratung-foerderung.de/INNO/Navigation/DE/go-inno/go-inno.html",
+    "branche": ["alle"],
+    "vorhaben": ["innovation", "beratung"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "WIPANO - Wissens- und Technologietransfer",
+    "whoGetsSupport": "Hochschulen, Forschungseinrichtungen und KMU",
+    "whatGetsSupport": "Schutzrechtsanmeldungen und Verwertung von Forschungsergebnissen",
+    "bundesland": "Bund",
+    "link": "https://www.bmwk.de/Redaktion/DE/Artikel/Technologie/wipano.html",
+    "branche": ["alle"],
+    "vorhaben": ["forschung", "technologietransfer"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "SMART Innovationsförderung",
+    "whoGetsSupport": "Einzelunternehmer und KMU",
+    "whatGetsSupport": "Förderung risikoreicher Forschungs- und Entwicklungsvorhaben",
+    "bundesland": "Bund",
+    "link": "https://www.innovation-beratung-foerderung.de/INNO/Navigation/DE/SMART-Innovation/smart-innovation.html",
+    "branche": ["alle"],
+    "vorhaben": ["forschung", "innovation"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine", "mittlere"]
+  },
+  {
+    "title": "Horizont Europa - KMU-Instrument",
+    "whoGetsSupport": "Innovative KMU in der EU",
+    "whatGetsSupport": "Förderung marktorientierter Innovationen",
+    "bundesland": "EU",
+    "link": "https://www.horizont-europa.de/",
+    "branche": ["alle"],
+    "vorhaben": ["innovation", "marktreife"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "COSME - Programm für Wettbewerbsfähigkeit",
+    "whoGetsSupport": "KMU in der EU",
+    "whatGetsSupport": "Finanzierungsinstrumente und Unterstützung für KMU",
+    "bundesland": "EU",
+    "link": "https://ec.europa.eu/growth/smes/cosme_de",
+    "branche": ["alle"],
+    "vorhaben": ["wachstum", "internationalisierung"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "EIC Accelerator",
+    "whoGetsSupport": "Innovative KMU und Start-ups",
+    "whatGetsSupport": "Finanzierung für breakthrough innovations mit Marktpotenzial",
+    "bundesland": "EU",
+    "link": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+    "branche": ["technologie", "deeptech"],
+    "vorhaben": ["innovation", "skalierung"],
+    "unternehmenGroesse": ["kleinstunternehmen", "kleine", "mittlere"]
+  },
+  {
+    "title": "ERP-Regionalprogramm",
+    "whoGetsSupport": "KMU und Freiberufler in strukturschwachen Gebieten",
+    "whatGetsSupport": "Zinsgünstige Kredite für Investitionen und Betriebsmittel",
+    "bundesland": "Bund",
+    "link": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Wachstum-finanzieren/Finanzierungsangebote/ERP-Regionalprogramm-(001)/",
+    "branche": ["alle"],
+    "vorhaben": ["investition", "regional"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "ERP-Innovationsprogramm",
+    "whoGetsSupport": "Unternehmen der gewerblichen Wirtschaft",
+    "whatGetsSupport": "Kredite für Forschung, Entwicklung und Markteinführung von Innovationen",
+    "bundesland": "Bund",
+    "link": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Innovation/Finanzierungsangebote/ERP-Innovationsprogramm-(185)/",
+    "branche": ["alle"],
+    "vorhaben": ["forschung", "innovation", "marktreife"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "KfW-Umweltprogramm",
+    "whoGetsSupport": "Unternehmen jeder Größe und Freiberufler",
+    "whatGetsSupport": "Investitionen zum Schutz der Umwelt",
+    "bundesland": "Bund",
+    "link": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Energie-Umwelt/Finanzierungsangebote/Umweltprogramm-(240-248)/",
+    "branche": ["alle"],
+    "vorhaben": ["umweltschutz", "nachhaltigkeit"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "IKK Innovativ - Investitionskredit Kommunale und Soziale Unternehmen",
+    "whoGetsSupport": "Kommunale Unternehmen und soziale Organisationen",
+    "whatGetsSupport": "Investitionen in Innovation und Digitalisierung",
+    "bundesland": "Bund",
+    "link": "https://www.kfw.de/inlandsfoerderung/Öffentliche-Einrichtungen/Kommunale-soziale-Unternehmen/Finanzierungsangebote/IKK-Innovativ-(215)/",
+    "branche": ["sozial", "kommunal"],
+    "vorhaben": ["innovation", "digitalisierung"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Bürgschaftsbank NRW",
+    "whoGetsSupport": "KMU in Nordrhein-Westfalen",
+    "whatGetsSupport": "Ausfallbürgschaften für Kredite bis 2,5 Mio. Euro",
+    "bundesland": "Nordrhein-Westfalen",
+    "link": "https://www.buergschaftsbank.nrw/",
+    "branche": ["alle"],
+    "vorhaben": ["investition", "betriebsmittel"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "Bürgschaftsbank Bayern",
+    "whoGetsSupport": "Mittelständische Unternehmen in Bayern",
+    "whatGetsSupport": "Bürgschaften für Kredite und Finanzierungen",
+    "bundesland": "Bayern",
+    "link": "https://www.bb-bayern.de/",
+    "branche": ["alle"],
+    "vorhaben": ["investition", "wachstum"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "Bürgschaftsbank Baden-Württemberg",
+    "whoGetsSupport": "Mittelständische Unternehmen in BW",
+    "whatGetsSupport": "Ausfallbürgschaften für Investitions- und Betriebsmittelkredite",
+    "bundesland": "Baden-Württemberg",
+    "link": "https://www.buergschaftsbank-bw.de/",
+    "branche": ["alle"],
+    "vorhaben": ["investition", "betriebsmittel"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "GTAI - Invest in Germany",
+    "whoGetsSupport": "Internationale Unternehmen",
+    "whatGetsSupport": "Beratung und Unterstützung bei Investitionen in Deutschland",
+    "bundesland": "Bund",
+    "link": "https://www.gtai.de/gtai-de/invest",
+    "branche": ["alle"],
+    "vorhaben": ["investition", "ansiedlung"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "DIHK - AHK-Exportförderung",
+    "whoGetsSupport": "Deutsche Unternehmen",
+    "whatGetsSupport": "Unterstützung bei Auslandsgeschäften und Exportaktivitäten",
+    "bundesland": "Bund",
+    "link": "https://www.dihk.de/de/themen-und-positionen/aussenwirtschaft",
+    "branche": ["alle"],
+    "vorhaben": ["export", "internationalisierung"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "BMWi-Markterschließungsprogramm",
+    "whoGetsSupport": "Deutsche KMU",
+    "whatGetsSupport": "Zuschüsse für Markterkundung und -erschließung im Ausland",
+    "bundesland": "Bund",
+    "link": "https://www.bmwk.de/Redaktion/DE/Artikel/Aussenwirtschaft/markterschliessungsprogramm.html",
+    "branche": ["alle"],
+    "vorhaben": ["export", "markterschliessung"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "GTAI - Exportkreditgarantien",
+    "whoGetsSupport": "Deutsche Exporteure",
+    "whatGetsSupport": "Absicherung von Exportgeschäften gegen politische und wirtschaftliche Risiken",
+    "bundesland": "Bund",
+    "link": "https://www.agaportal.de/",
+    "branche": ["alle"],
+    "vorhaben": ["export", "risikoschutz"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "KfW IPEX-Bank - Exportfinanzierung",
+    "whoGetsSupport": "Deutsche und europäische Unternehmen",
+    "whatGetsSupport": "Finanzierung von Exporten und Auslandsinvestitionen",
+    "bundesland": "Bund",
+    "link": "https://www.kfw-ipex-bank.de/",
+    "branche": ["alle"],
+    "vorhaben": ["export", "auslandsinvestition"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "DEG - Deutsche Investitions- und Entwicklungsgesellschaft",
+    "whoGetsSupport": "Deutsche Unternehmen mit Auslandsinvestitionen",
+    "whatGetsSupport": "Finanzierung und Beratung für Investitionen in Entwicklungs- und Schwellenländern",
+    "bundesland": "Bund",
+    "link": "https://www.deginvest.de/",
+    "branche": ["alle"],
+    "vorhaben": ["auslandsinvestition", "entwicklungszusammenarbeit"],
+    "unternehmenGroesse": ["mittlere", "grosse"]
+  },
+  {
+    "title": "EUREKA - Internationale F&E-Kooperationen",
+    "whoGetsSupport": "Unternehmen und Forschungseinrichtungen",
+    "whatGetsSupport": "Förderung grenzüberschreitender Innovationsprojekte",
+    "bundesland": "EU",
+    "link": "https://www.eurekanetwork.org/",
+    "branche": ["technologie", "forschung"],
+    "vorhaben": ["forschung", "innovation", "kooperation"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "CORNET - Kollektive Forschungsförderung",
+    "whoGetsSupport": "Forschungsvereinigungen und KMU",
+    "whatGetsSupport": "Förderung kollektiver Forschungsprojekte",
+    "bundesland": "EU",
+    "link": "https://www.cornet-era.net/",
+    "branche": ["alle"],
+    "vorhaben": ["forschung", "kooperation"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "INTERREG - Grenzüberschreitende Zusammenarbeit",
+    "whoGetsSupport": "Unternehmen und Organisationen in Grenzregionen",
+    "whatGetsSupport": "Förderung grenzüberschreitender Projekte und Kooperationen",
+    "bundesland": "EU",
+    "link": "https://www.interreg.de/",
+    "branche": ["alle"],
+    "vorhaben": ["kooperation", "regional"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Handwerks-Modernisierungskredit",
+    "whoGetsSupport": "Handwerksbetriebe",
+    "whatGetsSupport": "Zinsgünstige Kredite für Modernisierung und Digitalisierung",
+    "bundesland": "Bund",
+    "link": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Wachstum-finanzieren/Finanzierungsangebote/KfW-Unternehmerkredit-(037-047)/",
+    "branche": ["handwerk"],
+    "vorhaben": ["modernisierung", "digitalisierung"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "Meister-BAföG (Aufstiegs-BAföG)",
+    "whoGetsSupport": "Handwerker und andere Fachkräfte",
+    "whatGetsSupport": "Finanzielle Unterstützung für Weiterbildungen zum Meister oder Fachwirt",
+    "bundesland": "Bund",
+    "link": "https://www.aufstiegs-bafoeg.de/",
+    "branche": ["handwerk", "alle"],
+    "vorhaben": ["weiterbildung", "qualifizierung"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Umweltinnovationsprogramm (UIP)",
+    "whoGetsSupport": "Unternehmen der gewerblichen Wirtschaft",
+    "whatGetsSupport": "Förderung von Demonstrationsvorhaben mit Umweltentlastungspotenzial",
+    "bundesland": "Bund",
+    "link": "https://www.umweltinnovationsprogramm.de/",
+    "branche": ["alle"],
+    "vorhaben": ["umweltschutz", "innovation"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Deutsche Bundesstiftung Umwelt (DBU)",
+    "whoGetsSupport": "Unternehmen, Forschungseinrichtungen, Kommunen",
+    "whatGetsSupport": "Förderung innovativer umwelttechnischer Projekte",
+    "bundesland": "Bund",
+    "link": "https://www.dbu.de/",
+    "branche": ["umwelt", "technologie"],
+    "vorhaben": ["umweltschutz", "innovation"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Bundesprogramm Ländliche Entwicklung (BULE)",
+    "whoGetsSupport": "Unternehmen und Kommunen im ländlichen Raum",
+    "whatGetsSupport": "Förderung von Innovationen und Infrastruktur im ländlichen Raum",
+    "bundesland": "Bund",
+    "link": "https://www.ble.de/DE/Projektfoerderung/Foerderungen-Auftraege/BULE/BULE_node.html",
+    "branche": ["landwirtschaft", "alle"],
+    "vorhaben": ["innovation", "regional"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Agrarinvestitionsförderungsprogramm (AFP)",
+    "whoGetsSupport": "Landwirtschaftliche Betriebe",
+    "whatGetsSupport": "Zuschüsse für Investitionen in landwirtschaftliche Betriebe",
+    "bundesland": "Länder",
+    "link": "https://www.bmel.de/DE/themen/landwirtschaft/foerderung-agrarsozialpolitik/investitionsfoerderung/investitionsfoerderung_node.html",
+    "branche": ["landwirtschaft"],
+    "vorhaben": ["investition", "modernisierung"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Diversifizierung landwirtschaftlicher Betriebe",
+    "whoGetsSupport": "Landwirtschaftliche Unternehmer",
+    "whatGetsSupport": "Förderung der Diversifizierung in andere Wirtschaftszweige",
+    "bundesland": "Länder",
+    "link": "https://www.bmel.de/DE/themen/landwirtschaft/foerderung-agrarsozialpolitik/foerderung-laendlicher-raum/foerderung-laendlicher-raum_node.html",
+    "branche": ["landwirtschaft"],
+    "vorhaben": ["diversifizierung", "innovation"],
+    "unternehmenGroesse": ["kleine", "mittlere"]
+  },
+  {
+    "title": "KfW-Schnellkredit",
+    "whoGetsSupport": "Unternehmen mit mehr als 10 Beschäftigten (seit Corona-Krise)",
+    "whatGetsSupport": "Liquiditätshilfen für laufende Betriebskosten",
+    "bundesland": "Bund",
+    "link": "https://www.kfw.de/inlandsfoerderung/Unternehmen/KfW-Corona-Hilfe/Schnellkredit/",
+    "branche": ["alle"],
+    "vorhaben": ["liquiditaet", "betriebsmittel"],
+    "unternehmenGroesse": ["mittlere", "grosse"]
+  },
+  {
+    "title": "Überbrückungshilfe",
+    "whoGetsSupport": "Von Corona betroffene Unternehmen",
+    "whatGetsSupport": "Zuschüsse für Fixkosten bei Umsatzeinbußen",
+    "bundesland": "Bund",
+    "link": "https://www.ueberbrueckungshilfe-unternehmen.de/UBh/Navigation/DE/Home/home.html",
+    "branche": ["alle"],
+    "vorhaben": ["krisenhilfe", "fixkosten"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Neustarthilfe für Soloselbständige",
+    "whoGetsSupport": "Soloselbständige und Künstler",
+    "whatGetsSupport": "Einmalige Zahlung zum Lebensunterhalt",
+    "bundesland": "Bund",
+    "link": "https://www.neustarthilfe-soloselbstaendige.de/",
+    "branche": ["alle", "kultur"],
+    "vorhaben": ["krisenhilfe", "lebensunterhalt"],
+    "unternehmenGroesse": ["kleinstunternehmen"]
+  },
+  {
+    "title": "Neustart Kultur",
+    "whoGetsSupport": "Kultureinrichtungen und Künstler",
+    "whatGetsSupport": "Förderung zur Erhaltung und Stärkung der Kulturlandschaft",
+    "bundesland": "Bund",
+    "link": "https://www.bundesregierung.de/breg-de/suche/neustart-kultur-1793086",
+    "branche": ["kultur"],
+    "vorhaben": ["krisenhilfe", "kulturfoerderung"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Creative Europe MEDIA",
+    "whoGetsSupport": "Audiovisuelle Unternehmen und Kulturschaffende",
+    "whatGetsSupport": "Förderung der audiovisuellen Industrie und digitaler Medien",
+    "bundesland": "EU",
+    "link": "https://culture.ec.europa.eu/creative-europe/creative-europe-media",
+    "branche": ["medien", "kultur"],
+    "vorhaben": ["kulturfoerderung", "digitalisierung"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Filmförderungsanstalt (FFA)",
+    "whoGetsSupport": "Filmwirtschaft und Kinobranche",
+    "whatGetsSupport": "Förderung von Filmproduktion, -verleih und Kinomodernisierung",
+    "bundesland": "Bund",
+    "link": "https://www.ffa.de/",
+    "branche": ["film", "medien"],
+    "vorhaben": ["produktion", "modernisierung"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Gründer- und Nachfolgetag Thüringen",
+    "whoGetsSupport": "Gründer und Nachfolger in Thüringen",
+    "whatGetsSupport": "Informations- und Vernetzungsveranstaltung",
+    "bundesland": "Thüringen",
+    "link": "https://www.gruender-nachfolge-tag.de/",
+    "branche": ["alle"],
+    "vorhaben": ["gruendung", "nachfolge", "vernetzung"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Bayern Innovativ - Cluster-Förderung",
+    "whoGetsSupport": "Unternehmen in bayerischen Technologie-Clustern",
+    "whatGetsSupport": "Vernetzung, Beratung und Förderung innovativer Projekte",
+    "bundesland": "Bayern",
+    "link": "https://www.bayern-innovativ.de/",
+    "branche": ["technologie", "alle"],
+    "vorhaben": ["innovation", "vernetzung"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "BioRegio STERN - Biotechnologie-Förderung",
+    "whoGetsSupport": "Biotechnologie-Unternehmen in Baden-Württemberg",
+    "whatGetsSupport": "Cluster-Management und Förderberatung für Biotech-Unternehmen",
+    "bundesland": "Baden-Württemberg",
+    "link": "https://www.bioregio-stern.de/",
+    "branche": ["biotech", "medtech"],
+    "vorhaben": ["innovation", "vernetzung"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Berlin Partner - Ansiedlungsförderung",
+    "whoGetsSupport": "Unternehmen bei Ansiedlung in Berlin",
+    "whatGetsSupport": "Beratung, Standortsuche und Fördermittelberatung",
+    "bundesland": "Berlin",
+    "link": "https://www.berlin-partner.de/",
+    "branche": ["alle"],
+    "vorhaben": ["ansiedlung", "beratung"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Hamburg Kreativ Gesellschaft - Kultur- und Kreativwirtschaft",
+    "whoGetsSupport": "Kreativunternehmen und Kulturschaffende in Hamburg",
+    "whatGetsSupport": "Beratung, Förderung und Vernetzung der Kreativwirtschaft",
+    "bundesland": "Hamburg",
+    "link": "https://kreativgesellschaft.org/",
+    "branche": ["kultur", "kreativ"],
+    "vorhaben": ["foerderung", "vernetzung"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Cybersecurity-Förderung des BSI",
+    "whoGetsSupport": "Unternehmen und Forschungseinrichtungen",
+    "whatGetsSupport": "Förderung von Cybersecurity-Innovationen und -Forschung",
+    "bundesland": "Bund",
+    "link": "https://www.bsi.bund.de/",
+    "branche": ["it", "sicherheit"],
+    "vorhaben": ["cybersecurity", "forschung"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "Digital Hub Initiative",
+    "whoGetsSupport": "Digitale Startups und etablierte Unternehmen",
+    "whatGetsSupport": "Vernetzung und Förderung digitaler Ökosysteme",
+    "bundesland": "Bund",
+    "link": "https://www.bmwk.de/Redaktion/DE/Artikel/Digitale-Welt/digital-hubs.html",
+    "branche": ["it", "digital"],
+    "vorhaben": ["digitalisierung", "vernetzung"],
+    "unternehmenGroesse": ["alle"]
+  },
+  {
+    "title": "SPRINT - Innovationen in der Produktion",
+    "whoGetsSupport": "Unternehmen der Produktionstechnik",
+    "whatGetsSupport": "Förderung von Innovationen in der Produktion",
+    "bundesland": "Bund",
+    "link": "https://www.sprint-produktion.de/",
+    "branche": ["produktion", "industrie"],
+    "vorhaben": ["innovation", "produktion"],
+    "unternehmenGroesse": ["alle"]
+  }
+]
